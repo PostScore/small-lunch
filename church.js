@@ -31,6 +31,7 @@
   let moved = [];            // questions the leader swapped away from, so they do not come straight back
   let looking = { at: "welcome", round: 0, page: 0 };
   let phonesReady = false;
+  const onWeb = location.protocol === "https:"; // a plain website, with no server behind it for phones
   const seed = () => Math.floor(Math.random() * 1e9);
   const plan = () => R.LENGTHS[setup.length] ?? R.LENGTHS[5];
 
@@ -115,7 +116,8 @@
     $("starts-note").textContent = !setup.starts ? "Optional. The welcome screen counts down while people find their seats." : startsAt() ? "The welcome screen counts down to this time. You still press the button to begin." : "That time has gone by today, so there won't be a countdown.";
     $("cause-note").textContent = !setup.hasCause ? "Money never goes through this game." : setup.cause.url && !R.link(setup.cause.url) ? "That address doesn't look right. It should look like example.org/give." : "Shown with a code people can scan. Money never goes through this game.";
     $("phones-note").textContent = phonesReady ? (setup.phones ? (relay ? `Room ${relay.code} is still open, so phones that joined stay in.` : "A code appears on the welcome screen. People can still call out answers.") : "Nobody needs a phone or the internet.")
-      : "Nobody needs a phone or the internet. Phones can join only when you open the game with “Start church mode” in its folder.";
+      : onWeb ? "Nobody needs a phone. To let phones join too, use the free " : "Nobody needs a phone or the internet. Phones can join only when you open the game with “Start church mode” in its folder.";
+    if (!phonesReady && onWeb) $("phones-note").insertAdjacentHTML("beforeend", '<a href="https://github.com/PostScore/small-lunch/releases/latest" target="_blank" rel="noopener">Windows app</a>.');
     const typed = !themes.some((t) => t.key === setup.topic) && setup.topic.trim();
     const about = R.readTopic(setup.topic);
     const fit = about ? setup.questions.filter((id) => R.relevance(question(id), about) > 0).length : setup.questions.length;

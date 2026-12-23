@@ -20,6 +20,7 @@ Read `docs/DESIGN.md` for how the parts fit together.
 - `config.js` holds the charity. Progress lives in the player's browser only, under keys that begin `loaves.`; renaming them would lose people's progress.
 
 ## Rules
+- Pushing to `main` puts the web version live at https://postscore.github.io/small-lunch/ once the checks pass (`.github/workflows/checks.yml`). A new kind of file has to be added to the copy step there.
 - This repository is public. Never commit anything private, and commit only with GitHub's noreply address.
 - Keep every test silent. Test browsers must run muted.
 - No secrets are needed.

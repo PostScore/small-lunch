@@ -21,3 +21,30 @@ jobs:
       - run: npm run typecheck --if-present
       - run: npm test --if-present
       - run: npm run build --if-present
+
+  website:
+    needs: checks
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.live.outputs.page_url }}
+    concurrency:
+      group: website
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gather the game's own files
+        run: |
+          mkdir site
+          cp *.html *.js *.css *.svg *.webp share.jpg LICENSE site/
+          cp -r fonts vendor site/
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: live
+        uses: actions/deploy-pages@v5

@@ -8,6 +8,10 @@ It is free, with no ads, no accounts and no tracking. Play it by yourself every 
 
 ## Get it
 
+**Play it now in your browser:** [the daily game](https://postscore.github.io/small-lunch/) or [church mode](https://postscore.github.io/small-lunch/church.html). There is nothing to install.
+
+To use it without the internet, or to let phones join in church mode, download it:
+
 **On Windows:** download **Small-Lunch.exe** from the [latest release](https://github.com/PostScore/small-lunch/releases/latest) and open it. Nothing to install. Windows will probably warn that it comes from an unknown publisher, because the file is not signed. Choose **More info**, then **Run anyway**.
 
 **On anything else:** choose the green **Code** button above, then **Download ZIP**. Unzip it and open `index.html` for the daily game or `church.html` for church mode. Neither needs the internet.
@@ -38,14 +42,14 @@ Made to open a service, youth night or small group in 3, 5 or 10 minutes.
 
 ![The end of a session: everyone on the hillside fed and twelve full baskets](docs/images/ending.webp)
 
-**Phones, if you want them.** In the Windows app, choose **Phones too**. People on the same Wi-Fi scan a code and join without giving a name. If phones cannot connect, the computer's firewall or a guest Wi-Fi network is usually the reason. On a Mac or Linux, install [Node.js](https://nodejs.org) 24 or newer and run `npm run church` in the game's folder.
+**Phones, if you want them.** The web version can't connect phones, but the Windows app can. In the app, choose **Phones too**. People on the same Wi-Fi scan a code and join without giving a name. If phones cannot connect, the computer's firewall or a guest Wi-Fi network is usually the reason. On a Mac or Linux, install [Node.js](https://nodejs.org) 24 or newer and run `npm run church` in the game's folder.
 
 ## Good to know
 
 - There are 364 questions and about 19,000 accepted answers. They were checked against the Bible text, but **no pastor or Bible teacher has reviewed them yet**.
 - Very open questions can still turn down a right answer. In church mode, the leader can choose **Count it anyway**. Please [tell us what was missing](https://github.com/PostScore/small-lunch/issues/new/choose).
 - It is new. It has been tested on a computer, but not yet in a real service, so try it on your projector first.
-- Your progress stays on your own device.
+- Your progress stays in your own browser. The web version is hosted by GitHub, which records visitors' internet addresses for security. The game itself collects nothing.
 - The donate button opens the website of Union Rescue Mission. This project is not connected with them and never handles money. To point it somewhere else, edit `config.js`.
 
 ## For developers
