@@ -5,6 +5,7 @@ html { background: var(--paper); color-scheme: light; scrollbar-color: #9db5a4 t
 body { min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1fr) minmax(24rem, 34%); background: var(--paper); }
 [hidden] { display: none !important; }
 h1, .plan h2 { font-family: var(--serif); font-weight: 400; text-wrap: balance; }
+.help a { color: var(--lake); }
 .help { color: var(--quiet); font-size: 1rem; line-height: 1.4; }
 .help:empty { display: none; }
 .row { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
