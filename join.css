@@ -1,0 +1,60 @@
+/* The phone page in church mode. Shared pieces are in base.css. */
+body { min-height: 100dvh; display: flex; flex-direction: column; background: var(--paper); }
+header { position: relative; flex: none; height: 24dvh; min-height: 7rem; max-height: 14rem; overflow: hidden; background: linear-gradient(#8fcbe0, #fbe3b4); }
+.land { position: absolute; inset: auto 0 0; width: 100%; height: 72%; display: block; }
+.lunch { position: absolute; left: 0; right: 0; bottom: .6rem; display: flex; justify-content: center; align-items: flex-end; gap: .35rem; }
+.lunch svg { width: 2.75rem; height: 1.95rem; --fill: var(--bread); --edge: var(--crust); --thick: 1.5; }
+.lunch .is-fish { --fill: #7cc3d8; --edge: var(--lake); }
+/* While answering, the keyboard takes half the screen, so the picture gives up its space. */
+.answering header { display: none; }
+main { flex: 1; width: 100%; max-width: 34rem; margin: 0 auto; padding: 1.5rem 1.25rem 2rem; outline: none; }
+.answering main { padding-top: .85rem; }
+h1, h2 { font: 400 1.75rem/1.2 var(--serif); text-wrap: balance; overflow-wrap: anywhere; }
+h1 { font-size: 2.125rem; }
+main p { text-wrap: pretty; overflow-wrap: anywhere; }
+main a { color: var(--lake); }
+main > * + * { margin-top: 1rem; }
+.quiet { color: var(--quiet); }
+.where { color: var(--quiet); font-weight: 600; }
+#trouble:empty { display: none; }
+#trouble { position: sticky; top: 0; z-index: 1; padding: .7rem 1.25rem; text-align: center; font-weight: 600; color: var(--ink); background: #ffe2a1; }
+
+#letters { font-size: 1.75rem; font-weight: 700; letter-spacing: .3em; text-transform: uppercase; text-align: center; padding-left: 1.3em; min-height: 3.75rem; }
+.wide { width: 100%; min-height: 3.75rem; font-size: 1.1875rem; }
+form .wide, .note + .wide { margin-top: .5rem; }
+.sides { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+.sides button { min-height: 7.5rem; font-size: 1.25rem; overflow-wrap: anywhere; padding: .75rem; }
+
+.top { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; color: var(--quiet); font-weight: 600; }
+.left { color: var(--ink); font-weight: 800; font-size: 1.25rem; font-variant-numeric: tabular-nums; }
+.clock { height: .5rem; margin-top: .4rem; border-radius: 1rem; background: var(--line); overflow: hidden; }
+.clock i { display: block; height: 100%; background: var(--lake); transform-origin: left; border-radius: inherit; }
+.late .clock i { background: var(--alert); }
+.late .left { color: var(--alert); }
+.answering h2 { font-size: 1.5rem; }
+.answering .quiet { margin-top: .35rem; }
+#box { margin-top: .75rem; }
+.answer-box label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.answer-box .offers { margin-top: 0; }
+/* Clear of the ring around the field. */
+.entry + .note { margin-top: .6rem; }
+
+.mine { padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.mine li { padding: .6rem 0; border-bottom: 1px solid var(--line); }
+.mine strong { display: block; font-size: 1.125rem; }
+.mine span { color: var(--quiet); }
+
+blockquote { font: 400 1.375rem/1.45 var(--serif); overflow-wrap: anywhere; }
+cite { display: block; margin-top: .5rem; font: 600 1rem/1.5 "Figtree", system-ui, sans-serif; color: var(--quiet); }
+.keep { background: var(--leaf); color: #f3faee; border-radius: 1rem; padding: 1.35rem; margin-top: 1.5rem; }
+.keep h3 { font: 600 1rem/1.4 "Figtree", system-ui, sans-serif; color: #c4dccb; }
+.keep p { margin-top: .35rem; font: 400 1.375rem/1.35 var(--serif); }
+.copy-text { position: fixed; top: 0; left: 0; width: 1px; height: 1px; opacity: 0; }
+@media (max-width: 360px) {
+  main { padding-left: 1rem; padding-right: 1rem; }
+  h2 { font-size: 1.5rem; }
+  .answering h2 { font-size: 1.3125rem; }
+  .entry button { padding-left: 1rem; padding-right: 1rem; }
+}
+@media (min-width: 700px) { main { padding-top: 2.5rem; } }
+@media (max-height: 460px) { header { height: 5rem; min-height: 5rem; } }

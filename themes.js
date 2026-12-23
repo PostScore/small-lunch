@@ -1,0 +1,35 @@
+// The themes a church can choose from. Each closes on a verse, one line that leads into the service,
+// and a question a small group could talk about.
+globalThis.LF_THEMES = [
+  { key: "giving", name: "Generosity and giving", verse: "John 6:9-11", bridge: "One boy's lunch looked too small to matter until he handed it over.", ask: "What small thing could you put in Jesus' hands this week?" },
+  { key: "christmas", name: "Christmas", verse: "Luke 2:10-11", bridge: "The first people to hear the news were shepherds working the night shift.", ask: "Who in your life needs to hear good news this Christmas?" },
+  { key: "easter", name: "Easter and Holy Week", verse: "Matthew 28:5-6", bridge: "They came to the tomb with spices for a burial and left with news to tell.", ask: "Where do you need to be reminded that he is risen?" },
+  { key: "harvest", name: "Harvest and Thanksgiving", verse: "Psalm 100:4-5", bridge: "Before the bread fed anyone, Jesus stopped to give thanks for it.", ask: "What have you been given this year that you have not said thank you for?" },
+  { key: "jesus", name: "The life of Jesus", verse: "John 20:30-31", bridge: "Every name and story here was written down so we could know him.", ask: "Which story about Jesus do you come back to most?" },
+  { key: "miracles", name: "Miracles", verse: "Mark 9:23-24", bridge: "Even a father with half a prayer was heard.", ask: "What would you ask for if you were not afraid to ask?" },
+  { key: "teaching", name: "Parables and teaching", verse: "Matthew 7:24-25", bridge: "Knowing the stories is a start. Jesus asked us to build on them.", ask: "Which of Jesus' teachings is hardest to live out right now?" },
+  { key: "church", name: "The early church", verse: "Acts 2:42", bridge: "The church began with ordinary people, a shared table and a lot of prayer.", ask: "What would make this church feel more like that one?" },
+  { key: "letters", name: "Living it out", verse: "Colossians 3:16-17", bridge: "Paul wrote to real people with real problems, and his letters still find us.", ask: "Which line from these letters could you carry into Monday?" },
+  { key: "beginnings", name: "Creation to Noah", verse: "Genesis 1:31", bridge: "Before anything went wrong, God looked at all he had made and called it very good.", ask: "Where have you noticed something very good lately?" },
+  { key: "patriarchs", name: "Abraham to Joseph", verse: "Genesis 50:20", bridge: "This family got a great deal wrong, and God kept his promise to them.", ask: "Can you see good that came out of something hard?" },
+  { key: "moses", name: "Moses and the Exodus", verse: "Exodus 14:14", bridge: "The people at the sea had nowhere to go, and that is where God made a way.", ask: "Where do you need God to make a way?" },
+  { key: "conquest", name: "Joshua, Judges and Ruth", verse: "Joshua 1:9", bridge: "God kept choosing people who thought he had the wrong person.", ask: "What would you try if you knew God was with you?" },
+  { key: "david", name: "David", verse: "1 Samuel 16:7", bridge: "Everyone in the room overlooked the youngest son, except God.", ask: "Who might God see in our community that we have overlooked?" },
+  { key: "kings", name: "Kings and Elijah", verse: "1 Kings 19:11-12", bridge: "After the wind, the earthquake and the fire, God spoke quietly.", ask: "What helps you get quiet enough to listen?" },
+  { key: "exile", name: "Daniel, Esther and Nehemiah", verse: "Esther 4:14", bridge: "Faithful people far from home did the next right thing.", ask: "Why might God have put you exactly where you are?" },
+  { key: "prophets", name: "The prophets", verse: "Micah 6:8", bridge: "The prophets said it many ways, and Micah said it in one line.", ask: "Which is hardest for you: justice, mercy or walking humbly?" },
+  { key: "wisdom", name: "Psalms, Proverbs and Job", verse: "Psalm 23:1-4", bridge: "These are the words people have prayed in the dark for thousands of years.", ask: "Which psalm or proverb has carried you?" },
+  { key: "revelation", name: "Revelation and heaven", verse: "Revelation 21:4-5", bridge: "The last pages of the Bible end with God wiping away tears.", ask: "What are you most looking forward to God making new?" },
+  { key: "women", name: "Women of the Bible", verse: "Luke 8:1-3", bridge: "Many of the people who kept this story alive are ones we rarely name.", ask: "Which woman of faith shaped yours?" },
+  { key: "family", name: "Families", verse: "Colossians 3:13-14", bridge: "There is not one perfect family in the whole Bible.", ask: "Who in your family could use some patience from you this week?" },
+  { key: "prayer", name: "Prayer", verse: "Philippians 4:6-7", bridge: "Kings, prisoners and worried mothers all prayed, and none of them had the perfect words.", ask: "What have you stopped praying about that you could start again?" },
+  { key: "worship", name: "Worship", verse: "Psalm 95:6", bridge: "God's people have always brought their best and come to him together.", ask: "What helps you worship with your whole heart?" },
+  { key: "courage", name: "Courage and faith", verse: "Hebrews 12:1-2", bridge: "The people we just named are the crowd cheering us on.", ask: "What is one brave step in front of you?" },
+  { key: "work", name: "Work and everyday life", verse: "Colossians 3:23-24", bridge: "Tentmakers, shepherds and fishermen did most of the work in this book.", ask: "How could tomorrow's ordinary work be something you offer to God?" },
+  { key: "nature", name: "Creation and nature", verse: "Matthew 6:26", bridge: "Jesus pointed at birds and wildflowers to show us how God takes care of things.", ask: "What in creation reminds you that God is near?" },
+  { key: "places", name: "Bible places", verse: "Psalm 121:1-2", bridge: "These are real places, where God met real people.", ask: "Where have you felt closest to God?" },
+  { key: "books", name: "Books of the Bible", verse: "2 Timothy 3:16-17", bridge: "Sixty-six books and dozens of writers point to one story.", ask: "Which book of the Bible do you want to know better?" },
+];
+// Never suggested for a service: a topic that divides churches, or one that is not for children.
+// A leader can still add these by hand.
+globalThis.LF_NOT_SUGGESTED = ["jesus-brothers", "flesh", "sodom", "god-hates", "surprising-commands", "absalom-story", "proverbs-warns", "tricked", "babies"];

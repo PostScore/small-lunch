@@ -1,0 +1,4 @@
+{
+  "compilerOptions": { "allowJs": true, "checkJs": true, "noEmit": true, "strict": true, "target": "es2022", "lib": ["es2023"], "module": "nodenext", "types": [], "skipLibCheck": true },
+  "files": ["globals.d.ts", "questions.js", "questions-2.js", "questions-3.js", "questions-4.js", "questions-5.js", "questions-6.js", "questions-7.js", "questions-8.js", "questions-9.js", "questions-10.js", "order.js", "names.js", "game.js", "words.js", "themes.js", "gather.js"]
+}

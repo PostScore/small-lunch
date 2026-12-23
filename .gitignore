@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.p8
+*.p12
+*.jks
+*.keystore
+
+# Installed packages and generated files
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.next/
+.expo/
+.vercel/
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+
+# Machine files
+.DS_Store
+Thumbs.db
+*.log
+
+# Bible chapters read by tools/check-refs.mjs
+.cache/

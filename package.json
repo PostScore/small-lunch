@@ -1,0 +1,36 @@
+{
+  "name": "small-lunch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Bible game that feeds 5,000: a daily game, and a big-screen opener for churches.",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "church": "node tools/serve.mjs --church",
+    "exe": "node tools/build-exe.mjs",
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@fontsource/young-serif": "^5.3.1",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "jsqr": "^1.4.0",
+    "kjv": "^1.0.0",
+    "qrcode-generator": "^2.0.4",
+    "resedit": "^3.1.1",
+    "typescript": "^7.1.2"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PostScore/small-lunch.git"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

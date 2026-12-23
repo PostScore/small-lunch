@@ -1,0 +1,11 @@
+name: Something isn't working
+description: A problem with the game, church mode or the Windows app
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened, description: What you did, what you expected and what you saw instead }
+    validations: { required: true }
+  - type: input
+    id: where
+    attributes: { label: Where you were playing, placeholder: "The Windows app on Windows 11, or the ZIP in Safari on a Mac" }
